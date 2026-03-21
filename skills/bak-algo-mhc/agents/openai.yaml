@@ -1,0 +1,7 @@
+interface:
+  display_name: "mHC Retrofit"
+  short_description: "Retrofit static mHC into decoder-only Transformers"
+  default_prompt: "Use $mhc-retrofit to retrofit portable static mHC into this Hugging Face Llama/Qwen, nanoGPT-style, or custom decoder-only Transformer while preserving branch order, tuple outputs, and checkpoint-safe routing when needed."
+
+policy:
+  allow_implicit_invocation: true
